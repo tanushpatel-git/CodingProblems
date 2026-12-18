@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/tanushpatel-git/CodingProblems/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/tanushpatel-git/CodingProblems/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/tanushpatel-git/CodingProblems/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/tanushpatel-git/CodingProblems/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/tanushpatel-git/CodingProblems/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/tanushpatel-git/CodingProblems/tree/master/0371-sum-of-two-integers) |
 | [0866-prime-palindrome](https://github.com/tanushpatel-git/CodingProblems/tree/master/0866-prime-palindrome) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/tanushpatel-git/CodingProblems/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/tanushpatel-git/CodingProblems/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/tanushpatel-git/CodingProblems/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/tanushpatel-git/CodingProblems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tanushpatel-git/CodingProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/tanushpatel-git/CodingProblems/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/tanushpatel-git/CodingProblems/tree/master/0213-house-robber-ii) |
@@ -247,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/tanushpatel-git/CodingProblems/tree/master/0014-longest-common-prefix) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/tanushpatel-git/CodingProblems/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
