@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/tanushpatel-git/CodingProblems/tree/master/0371-sum-of-two-integers) |
 | [0866-prime-palindrome](https://github.com/tanushpatel-git/CodingProblems/tree/master/0866-prime-palindrome) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/tanushpatel-git/CodingProblems/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2769-find-the-maximum-achievable-number](https://github.com/tanushpatel-git/CodingProblems/tree/master/2769-find-the-maximum-achievable-number) |
 ## Array
 |  |
 | ------- |
