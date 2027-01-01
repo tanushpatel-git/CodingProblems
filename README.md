@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/tanushpatel-git/CodingProblems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tanushpatel-git/CodingProblems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/tanushpatel-git/CodingProblems/tree/master/0278-first-bad-version) |
 ## Trie
 |  |
 | ------- |
@@ -267,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/tanushpatel-git/CodingProblems/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/tanushpatel-git/CodingProblems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/tanushpatel-git/CodingProblems/tree/master/1732-find-the-highest-altitude) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanushpatel-git/CodingProblems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
