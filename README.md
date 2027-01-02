@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/tanushpatel-git/CodingProblems/tree/master/0796-rotate-string) |
 | [1189-maximum-number-of-balloons](https://github.com/tanushpatel-git/CodingProblems/tree/master/1189-maximum-number-of-balloons) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/tanushpatel-git/CodingProblems/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tanushpatel-git/CodingProblems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/tanushpatel-git/CodingProblems/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/tanushpatel-git/CodingProblems/tree/master/1189-maximum-number-of-balloons) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/tanushpatel-git/CodingProblems/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tanushpatel-git/CodingProblems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Backtracking
 |  |
 | ------- |
